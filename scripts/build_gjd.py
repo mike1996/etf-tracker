@@ -684,6 +684,7 @@ function bindRange(){
   });
 }
 </script>
+<script src="../pwa-register.js"></script>
 </body></html>"""
 
 

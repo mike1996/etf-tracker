@@ -74,7 +74,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("files", nargs="+")
     ap.add_argument("-m", "--message", required=True)
-    ap.add_argument("--repo", default="BRFG/etf-tracker")
+    ap.add_argument("--repo", default="mike1996/etf-tracker")
     ap.add_argument("--branch", default="main")
     ap.add_argument("--max-files", type=int, default=10,
                     help="单次最多几个文件（每个文件一个 commit，太多会污染历史）")

@@ -2,14 +2,14 @@
 
 两个只看**份额（亿份）**的 ETF 动向看板。不看价格、不看涨跌，只看钱是流进还是流出——因为 ETF 份额的增减，是申赎行为的直接证据，比成交量干净得多。
 
-线上地址：**https://brfg.github.io/etf-tracker/**
+线上地址：**https://mike1996.github.io/etf-tracker/**
 
 | 站点 | 起点 | 覆盖范围 | 回答什么问题 |
 | --- | --- | --- | --- |
-| [国家队宽基站](https://brfg.github.io/etf-tracker/国家队站/) | 2024-01-02 | 18 只汇金系宽基 ETF | 国家队这个月是在买还是在卖？买了多少？ |
-| [细分行业站](https://brfg.github.io/etf-tracker/行业站/) | 2016-12-01 | 12 大类 / 92 子类 / 700+ 只 | 钱在往哪个行业挪？哪个赛道在被抛弃？ |
+| [国家队宽基站](https://mike1996.github.io/etf-tracker/国家队站/) | 2024-01-02 | 18 只汇金系宽基 ETF | 国家队这个月是在买还是在卖？买了多少？ |
+| [细分行业站](https://mike1996.github.io/etf-tracker/行业站/) | 2016-12-01 | 12 大类 / 92 子类 / 700+ 只 | 钱在往哪个行业挪？哪个赛道在被抛弃？ |
 
-> 中文目录如果点不进去，直接访问 `https://brfg.github.io/etf-tracker/%E5%9B%BD%E5%AE%B6%E9%98%9F%E7%AB%99/`
+> 中文目录如果点不进去，直接访问 `https://mike1996.github.io/etf-tracker/%E5%9B%BD%E5%AE%B6%E9%98%9F%E7%AB%99/`
 
 ---
 
@@ -100,7 +100,7 @@ GitHub runner 的共享出口 IP 负载不可控，限流有偶发性，但冷�
 └─ 部署说明.md           # 上线操作手册
 ```
 
-**数据库不进仓库**（144MB，且每天变化），压缩成 47MB 放在 [Release `data`](https://github.com/BRFG/etf-tracker/releases/tag/data) 里，每次运行下载→增量→覆盖回写，仓库不会膨胀。
+**数据库不进仓库**（144MB，且每天变化），压缩成 47MB 放在 [Release `data`](https://github.com/mike1996/etf-tracker/releases/tag/data) 里，每次运行下载→增量→覆盖回写，仓库不会膨胀。
 
 ---
 
@@ -163,7 +163,7 @@ python scripts/check_page.py
 
 | 现象 | 处理 |
 | --- | --- |
-| 页面日期停在某天 | 看 [Actions](https://github.com/BRFG/etf-tracker/actions) 最近一次运行，红叉就是采集失败，等下次自动续采 |
+| 页面日期停在某天 | 看 [Actions](https://github.com/mike1996/etf-tracker/actions) 最近一次运行，红叉就是采集失败，等下次自动续采 |
 | 页面 404 | Pages 部署有 1–2 分钟延迟；另外确认 Settings → Pages → Source 仍是 GitHub Actions |
 | 定时不再触发 | GitHub 规定仓库连续 60 天无提交会停用定时任务。每天有数据回写，一般不会触发；若真停了，手动 Run 一次即可恢复 |
 | 想改标的/改分类 | 改 `scripts/` 下对应脚本后 push，下一次运行自动生效 |

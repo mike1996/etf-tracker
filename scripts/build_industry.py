@@ -646,6 +646,7 @@ window.addEventListener('resize',function(){{Object.keys(_charts).forEach(functi
 var firstTab=document.querySelector('#tabs button');
 ensureCat(firstTab.dataset.cid,function(){{renderCat(firstTab.dataset.cid);}});
 </script>
+<script src="../pwa-register.js"></script>
 </body></html>"""
 
 

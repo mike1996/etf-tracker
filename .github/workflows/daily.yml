@@ -79,6 +79,10 @@ jobs:
         run: |
           mkdir -p site
           cp 网页/index.html site/index.html
+          # PWA 资源（manifest / Service Worker / 注册器 / 图标）随站点发布。
+          # sw.js 用 registration.scope 作路径基准，放在站点根即可覆盖子站。
+          cp 网页/manifest.webmanifest 网页/sw.js 网页/pwa-register.js site/
+          cp -r 网页/icons site/
           # 先铺上一版，保证「未重建的站」仍有页面（而不是 404）
           if [ -d site_prev ]; then
             [ -d site_prev/国家队站 ] && cp -r site_prev/国家队站 site/
